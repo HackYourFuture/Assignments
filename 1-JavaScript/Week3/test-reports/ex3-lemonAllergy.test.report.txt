@@ -1,0 +1,15 @@
+*** Unit Test Error Report ***
+
+ PASS  1-JavaScript/Week3/assignment/ex3-lemonAllergy.test.js
+  js-wk3-ex3-lemonAllergy
+    ✅ sanitizeFruitBasket should take two parameters (1 ms)
+    ✅ sanitizeFruitBasket should not modify the original `fruitBasket` array (1 ms)
+    ✅ sanitizeFruitBasket should return a new array that does not include the unwanted `lemon`
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        0.434 s, estimated 1 s
+Ran all test suites matching /C:\\Users\\zet_a\\Desktop\\HYF\\Assignments-cohort52\\1-JavaScript\\Week3\\assignment\\ex3-lemonAllergy.test.js/i.
+No linting errors detected.
+No spelling errors detected.
