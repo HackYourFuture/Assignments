@@ -27,9 +27,13 @@ exercise file.
 import { rollDie } from '../../helpers/pokerDiceRoller.js';
 
 export function rollDice() {
-  // TODO Refactor this function
   const dice = [1, 2, 3, 4, 5];
-  return rollDie(1);
+  const promises = dice.map(num => {
+    return new Promise((resolve, reject) => {
+      rollDie(num).then(resolve).catch(reject);
+    })
+  })
+  return Promise.all(promises);
 }
 
 function main() {
@@ -43,4 +47,7 @@ if (process.env.NODE_ENV !== 'test') {
   main();
 }
 
-// TODO Replace this comment by your explanation that was asked for in the assignment description.
+/*
+  I think that the rolls are happening inside the API and multiple Promises are running which causes the outputs to mix up when they go to
+  in the Event Queue and then end up in the Call Stack
+*/
