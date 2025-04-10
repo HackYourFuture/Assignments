@@ -21,18 +21,73 @@ Use async/await and try/catch to handle promises.
 Try and avoid using global variables. As much as possible, try and use function 
 parameters and return values to pass data back and forth.
 ------------------------------------------------------------------------------*/
-function fetchData(/* TODO parameter(s) go here */) {
-  // TODO complete this function
+async function fetchData(url) {
+  const getData = await fetch(url);
+  if (!getData.ok) {
+    throw new Error('Invalid URL');
+  }
+
+  return getData.json();
 }
 
-function fetchAndPopulatePokemons(/* TODO parameter(s) go here */) {
-  // TODO complete this function
+function fetchAndPopulatePokemons(data) {
+  const pokemonList = data.results;
+
+  let selector = document.querySelector('select');
+  if (!selector) {
+    selector = document.createElement('select');
+    document.body.appendChild(selector);
+  }
+
+  pokemonList.map((pokemon) => {
+    const createOption = document.createElement('option');
+    createOption.textContent = pokemon.name;
+    createOption.value = pokemon.name;
+    selector.appendChild(createOption);
+  });
+
+  selector.addEventListener('change', async () => {
+    try {
+      const data = await fetchData(
+        `https://pokeapi.co/api/v2/pokemon/${selector.value}`
+      );
+      fetchImage(data);
+    } catch (error) {
+      throw new Error(error);
+    }
+  });
+
+  document.querySelector('button').style.display = 'none';
 }
 
-function fetchImage(/* TODO parameter(s) go here */) {
-  // TODO complete this function
+async function fetchImage(data) {
+  const pokemonImage = data.sprites.other.home.front_default;
+
+  let imgContainer = document.querySelector('#img-container');
+  if (!imgContainer) {
+    imgContainer = document.createElement('img');
+    imgContainer.id = 'img-container';
+    document.body.appendChild(imgContainer);
+  }
+
+  imgContainer.src = pokemonImage;
 }
 
 function main() {
-  // TODO complete this function
+  const createButton = document.createElement('button');
+  createButton.textContent = "Catch 'em all";
+  document.body.appendChild(createButton);
+
+  createButton.addEventListener('click', async () => {
+    try {
+      const data = await fetchData(
+        'https://pokeapi.co/api/v2/pokemon?limit=151'
+      );
+      fetchAndPopulatePokemons(data);
+    } catch (error) {
+      throw new Error(error);
+    }
+  });
 }
+
+window.addEventListener('load', main);

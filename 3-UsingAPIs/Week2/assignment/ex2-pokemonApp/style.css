@@ -1,1 +1,37 @@
-/* add your styling here */
+body {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+}
+
+button {
+  width: 300px;
+  padding: 10px 30px;
+  background-color: white;
+  border: 3px solid #3363af;
+  border-radius: 5px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #3363af;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #3363af;
+  color: #fff;
+}
+
+select {
+  padding: 10px;
+  width: 300px;
+  margin: 20px;
+  border: 3px solid #3363af;
+  border-radius: 5px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #3363af;
+  cursor: pointer;
+}

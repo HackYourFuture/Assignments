@@ -16,29 +16,33 @@ Full description at: https://github.com/HackYourFuture/Assignments/blob/main/3-U
    url with `.shx`. There is no server at the modified url, therefore this 
    should result in a network (DNS) error.
 ------------------------------------------------------------------------------*/
-function requestData(url) {
-  // TODO return a promise using `fetch()`
+async function requestData(url) {
+  const results = await fetch(url);
+  if (!results.ok) {
+    throw new Error('Invalid URL');
+  }
+  return results.json();
 }
 
 function renderImage(data) {
-  // TODO render the image to the DOM
-  console.log(data);
+  const newImg = document.createElement('img');
+  newImg.src = data.img;
+  document.body.appendChild(newImg);
 }
 
 function renderError(error) {
-  // TODO render the error to the DOM
-  console.log(error);
+  const newMessage = document.createElement('h1');
+  newMessage.textContent = error;
+  document.body.appendChild(newMessage);
 }
 
-// TODO refactor with async/await and try/catch
-function main() {
-  requestData('https://xkcd.now.sh/?comic=latest')
-    .then((data) => {
-      renderImage(data);
-    })
-    .catch((error) => {
-      renderError(error);
-    });
+async function main() {
+  try {
+    const data = await requestData('https://xkcd.now.sh/?comic=latest');
+    renderImage(data);
+  } catch (error) {
+    renderError(error);
+  }
 }
 
 window.addEventListener('load', main);
