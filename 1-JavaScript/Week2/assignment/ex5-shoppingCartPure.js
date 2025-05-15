@@ -15,9 +15,17 @@ it pure. Do the following:
 5. Confirm that you function passes the provided unit tests.
 ------------------------------------------------------------------------------*/
 // ! Function under test
-function addToShoppingCart(/* TODO parameter(s) go here */) {
-  // TODO complete this function
+function addToShoppingCart(cart, item) {
+  let updatedCart = [...cart, item];
+  if (updatedCart.length > 3) {
+    updatedCart.shift();
+  }
+  return updatedCart;
 }
+
+console.log(addToShoppingCart(["apple", "banana", "apple"], "apple"));
+
+
 
 // ! Test functions (plain vanilla JavaScript)
 function test1() {

@@ -30,31 +30,38 @@ randomly select array elements four times inside the `tellFortune` function
 body, this code is now written once only in a separated function.
 -----------------------------------------------------------------------------*/
 
-// This function should take an array as its parameter and return
-// a randomly selected element as its return value.
-function selectRandomly(/* TODO parameter(s) go here */) {
-  // TODO complete this function
+
+
+export function tellFortune(numKids, partnerNames, locations, jobTitles) {
+  function selectRandomly(array) {
+    let index = Math.floor(Math.random() * array.length);
+    return array[index];
+  }
+
+  let kids = selectRandomly(numKids);
+  let partner = selectRandomly(partnerNames);
+  let location = selectRandomly(locations);
+  let job = selectRandomly(jobTitles);
+
+  return `You will be a ${job} in ${location}, married to ${partner} with ${kids} kids.`;
 }
 
-export function tellFortune(/* TODO add parameter(s) here */) {
-  // TODO complete this function
-}
 
 function main() {
   const numKids = [
-    // TODO add elements here
+    3, 8, 9, 7, 2
   ];
 
   const partnerNames = [
-    // TODO add elements here
+   "Ahlam", "Farah", "Hanan", "Salwa", "Huha"
   ];
 
   const locations = [
-    // TODO add elements here
+   "Rotterdam", "Amsterdam", "Den Haag", "Utrecht", "Berkel en Rodenrijs"
   ];
 
   const jobTitles = [
-    // TODO add elements here
+   "JS Engineer", "Student", "Developer", "IT Support", "Manager"
   ];
 
   console.log(tellFortune(numKids, partnerNames, locations, jobTitles));

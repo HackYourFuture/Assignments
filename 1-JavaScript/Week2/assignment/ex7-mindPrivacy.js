@@ -29,9 +29,19 @@ const employeeRecords = [
 ];
 
 // ! Function under test
-function filterPrivateData(/* TODO parameter(s) go here */) {
-  // TODO complete this function
-}
+function filterPrivateData(array) {
+  let newArray = [];
+
+  for (let employee of array) {
+     
+    let { name, occupation, email } = employee;
+    let publicData = { name, occupation, email };
+    newArray.push(publicData);
+  };
+
+  return newArray;
+};
+
 
 // ! Test functions (plain vanilla JavaScript)
 function test1() {

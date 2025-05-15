@@ -19,13 +19,24 @@ instead!
 
 3. Complete the unit test functions and verify that all is working as expected.
 -----------------------------------------------------------------------------*/
-const cartForParty = {
-  // TODO complete this object
+let cartForParty = {
+  beer: 1.75,
+  chips: 0.88,
+  cheese: 2.10,
+   rice: 3.40,
+  oil: 2.99
 };
 
-function calculateTotalPrice(/* TODO parameter(s) go here */) {
-  // TODO replace this comment with your code
+function calculateTotalPrice(cart) {
+   let total = 0;
+    for (let item in cart) {
+      total += cart[item];
+  }
+   return `Total: €${total.toFixed(2)}`;
 }
+
+   console.log(calculateTotalPrice(cartForParty));
+
 
 // ! Test functions (plain vanilla JavaScript)
 function test1() {

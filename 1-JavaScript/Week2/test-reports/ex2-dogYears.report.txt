@@ -1,0 +1,24 @@
+*** Unit Test Error Report ***
+
+ PASS  .dist/1-JavaScript/Week2/unit-tests/ex2-dogYears.test.js
+  js-wk2-ex2-dogYears
+    ✅ should exist and be executable (2 ms)
+    ✅ should have all TODO comments removed
+    ✅ `calculateDogAge` should not contain unneeded console.log calls (1 ms)
+    ✅ should take a single parameter (1 ms)
+    ✅ should give 7 dog years for 1 human year (1 ms)
+    ✅ should give 14 dog years for 2 human years
+    ✅ give 21 dog years for 3 human years (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       7 passed, 7 total
+Snapshots:   0 total
+Time:        0.805 s
+Ran all test suites matching /C:\\HYF_All_Assignment\\Assignments-cohort53\\.dist\\1-JavaScript\\Week2\\unit-tests\\ex2-dogYears.test.js/i.
+No linting errors detected.
+
+
+*** Spell Checker Report ***
+
+1-JavaScript/Week2/assignment/ex2-dogYears.js:18:33 - Unknown word (puppys)
+1-JavaScript/Week2/assignment/ex2-dogYears.js:20:28 - Unknown word (puppys)
