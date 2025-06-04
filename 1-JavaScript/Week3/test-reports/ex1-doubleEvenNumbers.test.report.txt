@@ -73,6 +73,150 @@ Command failed: npx jest /Users/vlad/Desktop/HYF ASSIGMENT /Assignments-C53/1-Ja
 
     Expected four assertions to be called but received three assertion calls.
 
+ FAIL  .dist/1-JavaScript/Week2/unit-tests/ex3-tellFortune.test.js
+  ● js-wk2-ex3-tellFortune › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● js-wk2-ex3-tellFortune › should take four parameters
+
+    expect(received).toHaveLength(expected)
+
+    Expected length:   4
+    Received length:   0
+    Received function: [Function tellFortune]
+
+  ● js-wk2-ex3-tellFortune › `numKids` should be an array initialized with 5 elements
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 5
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex3-tellFortune › `locations` should be an array initialized with 5 elements
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 5
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex3-tellFortune › `partnerNames` should be an array initialized with 5 elements
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 5
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex3-tellFortune › `jobTitles` should be an array initialized with 5 elements
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 5
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex3-tellFortune › should tell the fortune by randomly selecting array values
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: ""
+    Received: "selectRandomly() is not called the expected number of times"
+
+ FAIL  .dist/3-UsingAPIs/Week1/unit-tests/ex1-johnWho.test.js
+  ● api-wk1-ex1-johnWho › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● api-wk1-ex1-johnWho › should call `new Promise()`
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+  ● api-wk1-ex1-johnWho › should take a single argument
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 2
+
+  ● api-wk1-ex1-johnWho › `resolve()` should be called with a one argument
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: undefined
+
+  ● api-wk1-ex1-johnWho › `reject()` should be called with a one argument
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: undefined
+
+  ● api-wk1-ex1-johnWho › should resolve when called with a string argument
+
+    TypeError: callback is not a function
+
+  ● api-wk1-ex1-johnWho › should resolve when called with a string argument
+
+    expect.assertions(3)
+
+    Expected three assertions to be called but received one assertion call.
+
+  ● api-wk1-ex1-johnWho › should reject with an Error object when called without an argument
+
+    TypeError: callback is not a function
+
+  ● api-wk1-ex1-johnWho › should reject with an Error object when called without an argument
+
+    expect.assertions(3)
+
+    Expected three assertions to be called but received one assertion call.
+
+ FAIL  .dist/1-JavaScript/Week2/unit-tests/ex2-dogYears.test.js
+  ● js-wk2-ex2-dogYears › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● js-wk2-ex2-dogYears › should take a single parameter
+
+    expect(received).toHaveLength(expected)
+
+    Expected length:   1
+    Received length:   0
+    Received function: [Function calculateDogAge]
+
+  ● js-wk2-ex2-dogYears › should give 7 dog years for 1 human year
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Your doggie is 7 years old in dog years!"
+    Received: undefined
+
+  ● js-wk2-ex2-dogYears › should give 14 dog years for 2 human years
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Your doggie is 14 years old in dog years!"
+    Received: undefined
+
+  ● js-wk2-ex2-dogYears › give 21 dog years for 3 human years
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Your doggie is 21 years old in dog years!"
+    Received: undefined
+
  FAIL  .dist/3-UsingAPIs/Week1/unit-tests/ex2-checkDoubleDigits.test.js
   ● api-wk1-ex2-checkDoubleDigits › should have all TODO comments removed
 
@@ -210,59 +354,69 @@ Command failed: npx jest /Users/vlad/Desktop/HYF ASSIGMENT /Assignments-C53/1-Ja
 
     Expected three assertions to be called but received two assertion calls.
 
- FAIL  .dist/3-UsingAPIs/Week1/unit-tests/ex1-johnWho.test.js
-  ● api-wk1-ex1-johnWho › should have all TODO comments removed
+ FAIL  .dist/1-JavaScript/Week3/unit-tests/ex5-wallet.test.js
+  ● js-wk3-ex5-wallet › q2: What is in the Call Stack, from top to bottom?
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+  ● js-wk3-ex5-wallet › q4: What is displayed in the console?
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+ FAIL  .dist/1-JavaScript/Week2/unit-tests/ex1-giveCompliment.test.js
+  ● js-wk2-ex1-giveCompliment › should have all TODO comments removed
 
     expect(received).toBeFalsy()
 
     Received: true
 
-  ● api-wk1-ex1-johnWho › should call `new Promise()`
+  ● js-wk2-ex1-giveCompliment › should take a single parameter
+
+    expect(received).toHaveLength(expected)
+
+    Expected length:   1
+    Received length:   0
+    Received function: [Function giveCompliment]
+
+  ● js-wk2-ex1-giveCompliment › the `compliments` array should be initialized with 10 strings
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 10
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex1-giveCompliment › should give a random compliment: You are `compliment`, `name`!
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: ""
+    Received: "compliment is not randomly selected"
+
+ FAIL  .dist/2-Browsers/Week1/unit-tests/ex3-hijackLogo.test.js
+  ● br-wk1-ex3-hijackLogo › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● br-wk1-ex3-hijackLogo › should set the `.src` property
 
     expect(received).toBeDefined()
 
     Received: undefined
 
-  ● api-wk1-ex1-johnWho › should take a single argument
+  ● br-wk1-ex3-hijackLogo › should set the `.srcset` property
 
-    expect(received).toBe(expected) // Object.is equality
+    expect(received).toBeDefined()
 
-    Expected: 1
-    Received: 2
-
-  ● api-wk1-ex1-johnWho › `resolve()` should be called with a one argument
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: 1
     Received: undefined
-
-  ● api-wk1-ex1-johnWho › `reject()` should be called with a one argument
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: 1
-    Received: undefined
-
-  ● api-wk1-ex1-johnWho › should resolve when called with a string argument
-
-    TypeError: callback is not a function
-
-  ● api-wk1-ex1-johnWho › should resolve when called with a string argument
-
-    expect.assertions(3)
-
-    Expected three assertions to be called but received one assertion call.
-
-  ● api-wk1-ex1-johnWho › should reject with an Error object when called without an argument
-
-    TypeError: callback is not a function
-
-  ● api-wk1-ex1-johnWho › should reject with an Error object when called without an argument
-
-    expect.assertions(3)
-
-    Expected three assertions to be called but received one assertion call.
 
  FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex4-diceRace.test.js
   ● api-wk2-ex4-diceRace › should have all TODO comments removed
@@ -298,44 +452,10 @@ Command failed: npx jest /Users/vlad/Desktop/HYF ASSIGMENT /Assignments-C53/1-Ja
 
     Expected three assertions to be called but received two assertion calls.
 
- FAIL  .dist/2-Browsers/Week1/unit-tests/ex3-hijackLogo.test.js
-  ● br-wk1-ex3-hijackLogo › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● br-wk1-ex3-hijackLogo › should set the `.src` property
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● br-wk1-ex3-hijackLogo › should set the `.srcset` property
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
- FAIL  .dist/1-JavaScript/Week3/unit-tests/ex5-wallet.test.js
-  ● js-wk3-ex5-wallet › q2: What is in the Call Stack, from top to bottom?
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: true
-    Received: false
-
-  ● js-wk3-ex5-wallet › q4: What is displayed in the console?
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: true
-    Received: false
-
- PASS  1-JavaScript/Week3/assignment/ex4-observable/ex4-observable.test.js
- PASS  1-JavaScript/Week3/assignment/ex3-lemonAllergy.test.js
  PASS  1-JavaScript/Week3/assignment/ex1-doubleEvenNumbers.test.js
  PASS  1-JavaScript/Week3/assignment/ex2-mondaysWorth.test.js
+ PASS  1-JavaScript/Week3/assignment/ex4-observable/ex4-observable.test.js
+ PASS  1-JavaScript/Week3/assignment/ex3-lemonAllergy.test.js
 /Users/vlad/Desktop/HYF ASSIGMENT /Assignments-C53/3-UsingAPIs/helpers/pokerDiceRoller.js:102
         reject(new Error(`Die ${die} rolled off the table.\n`));
                ^
@@ -348,124 +468,48 @@ Error: Die 1 rolled off the table.
     at processTimers (node:internal/timers:529:7)
 
 Node.js v22.14.0
- FAIL  .dist/1-JavaScript/Week2/unit-tests/ex1-giveCompliment.test.js
-  ● js-wk2-ex1-giveCompliment › should have all TODO comments removed
+ FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex1-programmerFun.test.js
+  ● api-wk2-ex1-programmerFun › should have all TODO comments removed
 
     expect(received).toBeFalsy()
 
     Received: true
 
-  ● js-wk2-ex1-giveCompliment › should take a single parameter
+  ● api-wk2-ex1-programmerFun › should use `fetch()`
 
-    expect(received).toHaveLength(expected)
+    expect(received).toBeDefined()
 
-    Expected length:   1
-    Received length:   0
-    Received function: [Function giveCompliment]
-
-  ● js-wk2-ex1-giveCompliment › the `compliments` array should be initialized with 10 strings
-
-    expect(received).toHaveLength(expected)
-
-    Expected length: 10
-    Received length: 0
-    Received array:  []
-
-  ● js-wk2-ex1-giveCompliment › should give a random compliment: You are `compliment`, `name`!
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: ""
-    Received: "compliment is not randomly selected"
-
- FAIL  .dist/1-JavaScript/Week2/unit-tests/ex3-tellFortune.test.js
-  ● js-wk2-ex3-tellFortune › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● js-wk2-ex3-tellFortune › should take four parameters
-
-    expect(received).toHaveLength(expected)
-
-    Expected length:   4
-    Received length:   0
-    Received function: [Function tellFortune]
-
-  ● js-wk2-ex3-tellFortune › `numKids` should be an array initialized with 5 elements
-
-    expect(received).toHaveLength(expected)
-
-    Expected length: 5
-    Received length: 0
-    Received array:  []
-
-  ● js-wk2-ex3-tellFortune › `locations` should be an array initialized with 5 elements
-
-    expect(received).toHaveLength(expected)
-
-    Expected length: 5
-    Received length: 0
-    Received array:  []
-
-  ● js-wk2-ex3-tellFortune › `partnerNames` should be an array initialized with 5 elements
-
-    expect(received).toHaveLength(expected)
-
-    Expected length: 5
-    Received length: 0
-    Received array:  []
-
-  ● js-wk2-ex3-tellFortune › `jobTitles` should be an array initialized with 5 elements
-
-    expect(received).toHaveLength(expected)
-
-    Expected length: 5
-    Received length: 0
-    Received array:  []
-
-  ● js-wk2-ex3-tellFortune › should tell the fortune by randomly selecting array values
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: ""
-    Received: "selectRandomly() is not called the expected number of times"
-
- FAIL  .dist/1-JavaScript/Week2/unit-tests/ex2-dogYears.test.js
-  ● js-wk2-ex2-dogYears › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● js-wk2-ex2-dogYears › should take a single parameter
-
-    expect(received).toHaveLength(expected)
-
-    Expected length:   1
-    Received length:   0
-    Received function: [Function calculateDogAge]
-
-  ● js-wk2-ex2-dogYears › should give 7 dog years for 1 human year
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: "Your doggie is 7 years old in dog years!"
     Received: undefined
 
-  ● js-wk2-ex2-dogYears › should give 14 dog years for 2 human years
+  ● api-wk2-ex1-programmerFun › should use async/wait
 
-    expect(received).toBe(expected) // Object.is equality
+    expect(received).toBeDefined()
 
-    Expected: "Your doggie is 14 years old in dog years!"
     Received: undefined
 
-  ● js-wk2-ex2-dogYears › give 21 dog years for 3 human years
+  ● api-wk2-ex1-programmerFun › should use try/catch
 
-    expect(received).toBe(expected) // Object.is equality
+    expect(received).toBeDefined()
 
-    Expected: "Your doggie is 21 years old in dog years!"
+    Received: undefined
+
+ FAIL  .dist/2-Browsers/Week1/unit-tests/ex5-catWalk.test.js
+  ● br-wk1-ex5-catWalk › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● br-wk1-ex5-catWalk › should use `setInterval()` and/or `setTimeout()`
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+  ● br-wk1-ex5-catWalk › should use `window.onload` or `window.addEventListener()` for the `load` or `DOMContentLoaded` event
+
+    expect(received).toBeDefined()
+
     Received: undefined
 
  FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex2-pokemonApp.test.js
@@ -488,25 +532,6 @@ Node.js v22.14.0
     Received: undefined
 
   ● api-wk2-ex2-pokemonApp › should use try/catch
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
- FAIL  .dist/2-Browsers/Week1/unit-tests/ex5-catWalk.test.js
-  ● br-wk1-ex5-catWalk › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● br-wk1-ex5-catWalk › should use `setInterval()` and/or `setTimeout()`
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● br-wk1-ex5-catWalk › should use `window.onload` or `window.addEventListener()` for the `load` or `DOMContentLoaded` event
 
     expect(received).toBeDefined()
 
@@ -546,31 +571,6 @@ Node.js v22.14.0
     Expected: 3
     Received: 0
 
- FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex1-programmerFun.test.js
-  ● api-wk2-ex1-programmerFun › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● api-wk2-ex1-programmerFun › should use `fetch()`
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● api-wk2-ex1-programmerFun › should use async/wait
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● api-wk2-ex1-programmerFun › should use try/catch
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
  FAIL  .dist/2-Browsers/Week1/unit-tests/ex2-aboutMe.test.js
   ● br-wk1-ex2-aboutMe › should have all TODO comments removed
 
@@ -590,7 +590,7 @@ Node.js v22.14.0
 
     Received: false
 
- FAIL  .dist/2-Browsers/Week1/unit-tests/ex4-whatsTheTime.test.js
+ FAIL  .dist/2-Browsers/Week1/unit-tests/ex4-whatsTheTime.test.js (5.095 s)
   ● br-wk1-ex4-whatsTheTime › should have all TODO comments removed
 
     expect(received).toBeFalsy()
@@ -682,6 +682,150 @@ Summary of all failing tests
 
     Expected four assertions to be called but received three assertion calls.
 
+ FAIL  .dist/1-JavaScript/Week2/unit-tests/ex3-tellFortune.test.js
+  ● js-wk2-ex3-tellFortune › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● js-wk2-ex3-tellFortune › should take four parameters
+
+    expect(received).toHaveLength(expected)
+
+    Expected length:   4
+    Received length:   0
+    Received function: [Function tellFortune]
+
+  ● js-wk2-ex3-tellFortune › `numKids` should be an array initialized with 5 elements
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 5
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex3-tellFortune › `locations` should be an array initialized with 5 elements
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 5
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex3-tellFortune › `partnerNames` should be an array initialized with 5 elements
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 5
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex3-tellFortune › `jobTitles` should be an array initialized with 5 elements
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 5
+    Received length: 0
+    Received array:  []
+
+  ● js-wk2-ex3-tellFortune › should tell the fortune by randomly selecting array values
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: ""
+    Received: "selectRandomly() is not called the expected number of times"
+
+ FAIL  .dist/3-UsingAPIs/Week1/unit-tests/ex1-johnWho.test.js
+  ● api-wk1-ex1-johnWho › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● api-wk1-ex1-johnWho › should call `new Promise()`
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+  ● api-wk1-ex1-johnWho › should take a single argument
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 2
+
+  ● api-wk1-ex1-johnWho › `resolve()` should be called with a one argument
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: undefined
+
+  ● api-wk1-ex1-johnWho › `reject()` should be called with a one argument
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: undefined
+
+  ● api-wk1-ex1-johnWho › should resolve when called with a string argument
+
+    TypeError: callback is not a function
+
+  ● api-wk1-ex1-johnWho › should resolve when called with a string argument
+
+    expect.assertions(3)
+
+    Expected three assertions to be called but received one assertion call.
+
+  ● api-wk1-ex1-johnWho › should reject with an Error object when called without an argument
+
+    TypeError: callback is not a function
+
+  ● api-wk1-ex1-johnWho › should reject with an Error object when called without an argument
+
+    expect.assertions(3)
+
+    Expected three assertions to be called but received one assertion call.
+
+ FAIL  .dist/1-JavaScript/Week2/unit-tests/ex2-dogYears.test.js
+  ● js-wk2-ex2-dogYears › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● js-wk2-ex2-dogYears › should take a single parameter
+
+    expect(received).toHaveLength(expected)
+
+    Expected length:   1
+    Received length:   0
+    Received function: [Function calculateDogAge]
+
+  ● js-wk2-ex2-dogYears › should give 7 dog years for 1 human year
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Your doggie is 7 years old in dog years!"
+    Received: undefined
+
+  ● js-wk2-ex2-dogYears › should give 14 dog years for 2 human years
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Your doggie is 14 years old in dog years!"
+    Received: undefined
+
+  ● js-wk2-ex2-dogYears › give 21 dog years for 3 human years
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: "Your doggie is 21 years old in dog years!"
+    Received: undefined
+
  FAIL  .dist/3-UsingAPIs/Week1/unit-tests/ex2-checkDoubleDigits.test.js
   ● api-wk1-ex2-checkDoubleDigits › should have all TODO comments removed
 
@@ -819,113 +963,6 @@ Summary of all failing tests
 
     Expected three assertions to be called but received two assertion calls.
 
- FAIL  .dist/3-UsingAPIs/Week1/unit-tests/ex1-johnWho.test.js
-  ● api-wk1-ex1-johnWho › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● api-wk1-ex1-johnWho › should call `new Promise()`
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● api-wk1-ex1-johnWho › should take a single argument
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: 1
-    Received: 2
-
-  ● api-wk1-ex1-johnWho › `resolve()` should be called with a one argument
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: 1
-    Received: undefined
-
-  ● api-wk1-ex1-johnWho › `reject()` should be called with a one argument
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: 1
-    Received: undefined
-
-  ● api-wk1-ex1-johnWho › should resolve when called with a string argument
-
-    TypeError: callback is not a function
-
-  ● api-wk1-ex1-johnWho › should resolve when called with a string argument
-
-    expect.assertions(3)
-
-    Expected three assertions to be called but received one assertion call.
-
-  ● api-wk1-ex1-johnWho › should reject with an Error object when called without an argument
-
-    TypeError: callback is not a function
-
-  ● api-wk1-ex1-johnWho › should reject with an Error object when called without an argument
-
-    expect.assertions(3)
-
-    Expected three assertions to be called but received one assertion call.
-
- FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex4-diceRace.test.js
-  ● api-wk2-ex4-diceRace › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● api-wk2-ex4-diceRace › should use `dice.map()`
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● api-wk2-ex4-diceRace › should use `Promise.race()`
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● api-wk2-ex4-diceRace › should resolve as soon as a die settles successfully
-
-    expect(received).toBeInstanceOf(expected)
-
-    Expected constructor: Promise
-
-    Received value has no prototype
-    Received value: undefined
-
-  ● api-wk2-ex4-diceRace › should resolve as soon as a die settles successfully
-
-    expect.assertions(3)
-
-    Expected three assertions to be called but received two assertion calls.
-
- FAIL  .dist/2-Browsers/Week1/unit-tests/ex3-hijackLogo.test.js
-  ● br-wk1-ex3-hijackLogo › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● br-wk1-ex3-hijackLogo › should set the `.src` property
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● br-wk1-ex3-hijackLogo › should set the `.srcset` property
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
  FAIL  .dist/1-JavaScript/Week3/unit-tests/ex5-wallet.test.js
   ● js-wk3-ex5-wallet › q2: What is in the Call Stack, from top to bottom?
 
@@ -971,94 +1008,101 @@ Summary of all failing tests
     Expected: ""
     Received: "compliment is not randomly selected"
 
- FAIL  .dist/1-JavaScript/Week2/unit-tests/ex3-tellFortune.test.js
-  ● js-wk2-ex3-tellFortune › should have all TODO comments removed
+ FAIL  .dist/2-Browsers/Week1/unit-tests/ex3-hijackLogo.test.js
+  ● br-wk1-ex3-hijackLogo › should have all TODO comments removed
 
     expect(received).toBeFalsy()
 
     Received: true
 
-  ● js-wk2-ex3-tellFortune › should take four parameters
+  ● br-wk1-ex3-hijackLogo › should set the `.src` property
 
-    expect(received).toHaveLength(expected)
+    expect(received).toBeDefined()
 
-    Expected length:   4
-    Received length:   0
-    Received function: [Function tellFortune]
+    Received: undefined
 
-  ● js-wk2-ex3-tellFortune › `numKids` should be an array initialized with 5 elements
+  ● br-wk1-ex3-hijackLogo › should set the `.srcset` property
 
-    expect(received).toHaveLength(expected)
+    expect(received).toBeDefined()
 
-    Expected length: 5
-    Received length: 0
-    Received array:  []
+    Received: undefined
 
-  ● js-wk2-ex3-tellFortune › `locations` should be an array initialized with 5 elements
-
-    expect(received).toHaveLength(expected)
-
-    Expected length: 5
-    Received length: 0
-    Received array:  []
-
-  ● js-wk2-ex3-tellFortune › `partnerNames` should be an array initialized with 5 elements
-
-    expect(received).toHaveLength(expected)
-
-    Expected length: 5
-    Received length: 0
-    Received array:  []
-
-  ● js-wk2-ex3-tellFortune › `jobTitles` should be an array initialized with 5 elements
-
-    expect(received).toHaveLength(expected)
-
-    Expected length: 5
-    Received length: 0
-    Received array:  []
-
-  ● js-wk2-ex3-tellFortune › should tell the fortune by randomly selecting array values
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: ""
-    Received: "selectRandomly() is not called the expected number of times"
-
- FAIL  .dist/1-JavaScript/Week2/unit-tests/ex2-dogYears.test.js
-  ● js-wk2-ex2-dogYears › should have all TODO comments removed
+ FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex4-diceRace.test.js
+  ● api-wk2-ex4-diceRace › should have all TODO comments removed
 
     expect(received).toBeFalsy()
 
     Received: true
 
-  ● js-wk2-ex2-dogYears › should take a single parameter
+  ● api-wk2-ex4-diceRace › should use `dice.map()`
 
-    expect(received).toHaveLength(expected)
+    expect(received).toBeDefined()
 
-    Expected length:   1
-    Received length:   0
-    Received function: [Function calculateDogAge]
-
-  ● js-wk2-ex2-dogYears › should give 7 dog years for 1 human year
-
-    expect(received).toBe(expected) // Object.is equality
-
-    Expected: "Your doggie is 7 years old in dog years!"
     Received: undefined
 
-  ● js-wk2-ex2-dogYears › should give 14 dog years for 2 human years
+  ● api-wk2-ex4-diceRace › should use `Promise.race()`
 
-    expect(received).toBe(expected) // Object.is equality
+    expect(received).toBeDefined()
 
-    Expected: "Your doggie is 14 years old in dog years!"
     Received: undefined
 
-  ● js-wk2-ex2-dogYears › give 21 dog years for 3 human years
+  ● api-wk2-ex4-diceRace › should resolve as soon as a die settles successfully
 
-    expect(received).toBe(expected) // Object.is equality
+    expect(received).toBeInstanceOf(expected)
 
-    Expected: "Your doggie is 21 years old in dog years!"
+    Expected constructor: Promise
+
+    Received value has no prototype
+    Received value: undefined
+
+  ● api-wk2-ex4-diceRace › should resolve as soon as a die settles successfully
+
+    expect.assertions(3)
+
+    Expected three assertions to be called but received two assertion calls.
+
+ FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex1-programmerFun.test.js
+  ● api-wk2-ex1-programmerFun › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● api-wk2-ex1-programmerFun › should use `fetch()`
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+  ● api-wk2-ex1-programmerFun › should use async/wait
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+  ● api-wk2-ex1-programmerFun › should use try/catch
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+ FAIL  .dist/2-Browsers/Week1/unit-tests/ex5-catWalk.test.js
+  ● br-wk1-ex5-catWalk › should have all TODO comments removed
+
+    expect(received).toBeFalsy()
+
+    Received: true
+
+  ● br-wk1-ex5-catWalk › should use `setInterval()` and/or `setTimeout()`
+
+    expect(received).toBeDefined()
+
+    Received: undefined
+
+  ● br-wk1-ex5-catWalk › should use `window.onload` or `window.addEventListener()` for the `load` or `DOMContentLoaded` event
+
+    expect(received).toBeDefined()
+
     Received: undefined
 
  FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex2-pokemonApp.test.js
@@ -1081,25 +1125,6 @@ Summary of all failing tests
     Received: undefined
 
   ● api-wk2-ex2-pokemonApp › should use try/catch
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
- FAIL  .dist/2-Browsers/Week1/unit-tests/ex5-catWalk.test.js
-  ● br-wk1-ex5-catWalk › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● br-wk1-ex5-catWalk › should use `setInterval()` and/or `setTimeout()`
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● br-wk1-ex5-catWalk › should use `window.onload` or `window.addEventListener()` for the `load` or `DOMContentLoaded` event
 
     expect(received).toBeDefined()
 
@@ -1139,31 +1164,6 @@ Summary of all failing tests
     Expected: 3
     Received: 0
 
- FAIL  .dist/3-UsingAPIs/Week2/unit-tests/ex1-programmerFun.test.js
-  ● api-wk2-ex1-programmerFun › should have all TODO comments removed
-
-    expect(received).toBeFalsy()
-
-    Received: true
-
-  ● api-wk2-ex1-programmerFun › should use `fetch()`
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● api-wk2-ex1-programmerFun › should use async/wait
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
-  ● api-wk2-ex1-programmerFun › should use try/catch
-
-    expect(received).toBeDefined()
-
-    Received: undefined
-
  FAIL  .dist/2-Browsers/Week1/unit-tests/ex2-aboutMe.test.js
   ● br-wk1-ex2-aboutMe › should have all TODO comments removed
 
@@ -1183,7 +1183,7 @@ Summary of all failing tests
 
     Received: false
 
- FAIL  .dist/2-Browsers/Week1/unit-tests/ex4-whatsTheTime.test.js
+ FAIL  .dist/2-Browsers/Week1/unit-tests/ex4-whatsTheTime.test.js (5.095 s)
   ● br-wk1-ex4-whatsTheTime › should have all TODO comments removed
 
     expect(received).toBeFalsy()
@@ -1206,7 +1206,7 @@ Summary of all failing tests
 Test Suites: 18 failed, 4 passed, 22 total
 Tests:       79 failed, 46 passed, 125 total
 Snapshots:   0 total
-Time:        5.576 s, estimated 11 s
+Time:        5.68 s
 Ran all test suites matching /\/Users\/vlad\/Desktop\/HYF|ASSIGMENT|\/Assignments-C53\/1-JavaScript\/Week3\/assignment\/ex1-doubleEvenNumbers.test.js/i.
 No linting errors detected.
 
