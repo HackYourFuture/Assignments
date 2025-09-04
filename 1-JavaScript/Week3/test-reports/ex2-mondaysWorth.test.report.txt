@@ -1,0 +1,19 @@
+*** Unit Test Error Report ***
+
+Command failed: npx jest D:/HYF_/Assignments/HYF_Assignments/1-JavaScript/Week3/assignment/ex2-mondaysWorth.test.js --colors --noStackTrace --json
+ FAIL  1-JavaScript/Week3/assignment/ex2-mondaysWorth.test.js
+  js-wk3-mondaysWorth
+    ✅ computeEarnings should take two parameters (3 ms)
+    ❌ computeEarnings should compute the earnings as a formatted Euro amount
+
+  ● js-wk3-mondaysWorth › computeEarnings should compute the earnings as a formatted Euro amount
+
+    ReferenceError: durationsArr is not defined
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 1 passed, 2 total
+Snapshots:   0 total
+Time:        1.556 s
+Ran all test suites matching /D:\\HYF_\\Assignments\\HYF_Assignments\\1-JavaScript\\Week3\\assignment\\ex2-mondaysWorth.test.js/i.
+No linting errors detected.
+No spelling errors detected.

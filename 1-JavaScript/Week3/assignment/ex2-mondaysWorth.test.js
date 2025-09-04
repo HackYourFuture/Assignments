@@ -30,8 +30,17 @@ const mondayTasks = [
 
 const hourlyRate = 25;
 
-function computeEarnings(/* TODO parameter(s) go here */) {
-  // TODO complete this function
+function computeEarnings(tasks, ratePerHour) {
+  durationsArr = tasks.map(function (item) {
+    return (item.duration / 60) * ratePerHour;
+  });
+
+  let totalAmount = 0;
+  for (const i of durationsArr) {
+    totalAmount += i;
+  }
+
+  return `€${totalAmount}`;
 }
 
 // ! Unit tests (using Jest)

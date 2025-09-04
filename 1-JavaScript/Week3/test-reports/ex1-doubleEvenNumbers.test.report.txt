@@ -1,0 +1,18 @@
+*** Unit Test Error Report ***
+
+console.log
+    [ 4, 8 ]
+
+      at Object.log (1-JavaScript/Week3/assignment/ex1-doubleEvenNumbers.test.js:33:13)
+
+ PASS  1-JavaScript/Week3/assignment/ex1-doubleEvenNumbers.test.js
+  js-wk3-ex1-doubleEvenNumbers
+    ✅ doubleEvenNumbers should take the even numbers and double them (40 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        1.437 s
+Ran all test suites matching /D:\\HYF_\\Assignments\\HYF_Assignments\\1-JavaScript\\Week3\\assignment\\ex1-doubleEvenNumbers.test.js/i.
+No linting errors detected.
+No spelling errors detected.
