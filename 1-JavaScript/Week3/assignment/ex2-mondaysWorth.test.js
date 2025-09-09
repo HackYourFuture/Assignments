@@ -30,8 +30,18 @@ const mondayTasks = [
 
 const hourlyRate = 25;
 
-function computeEarnings(/* TODO parameter(s) go here */) {
-  // TODO complete this function
+function computeEarnings(tasks, ratePerHour) {
+  const durationsArr = tasks.map(function (item) {
+    return (item.duration / 60) * ratePerHour;
+  });
+
+  let totalAmount = 0;
+  for (const i of durationsArr) {
+    totalAmount += i;
+  }
+
+  return `€${totalAmount.toFixed(2)}`;
+  
 }
 
 // ! Unit tests (using Jest)
@@ -48,3 +58,4 @@ describe('js-wk3-mondaysWorth', () => {
     expect(result).toBe(expected);
   });
 });
+

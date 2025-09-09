@@ -1,0 +1,33 @@
+*** Unit Test Error Report ***
+
+console.log
+    [
+      'apple',
+      'lemon',
+      'grapefruit',
+      'lemon',
+      'banana',
+      'watermelon',
+      'lemon'
+    ]
+
+      at Object.log (1-JavaScript/Week3/assignment/ex3-lemonAllergy.test.js:27:9)
+
+  console.log
+    [ 'apple', 'grapefruit', 'banana', 'watermelon' ]
+
+      at log (1-JavaScript/Week3/assignment/ex3-lemonAllergy.test.js:33:11)
+
+ PASS  1-JavaScript/Week3/assignment/ex3-lemonAllergy.test.js
+  js-wk3-ex3-lemonAllergy
+    ✅ sanitizeFruitBasket should take two parameters (4 ms)
+    ✅ sanitizeFruitBasket should not modify the original `fruitBasket` array (2 ms)
+    ✅ sanitizeFruitBasket should return a new array that does not include the unwanted `lemon` (4 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       3 passed, 3 total
+Snapshots:   0 total
+Time:        2.071 s
+Ran all test suites matching /D:\\HYF_\\Assignments\\HYF_Assignments\\1-JavaScript\\Week3\\assignment\\ex3-lemonAllergy.test.js/i.
+No linting errors detected.
+No spelling errors detected.
