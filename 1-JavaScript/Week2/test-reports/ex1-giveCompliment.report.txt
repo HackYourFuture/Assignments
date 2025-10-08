@@ -1,0 +1,23 @@
+*** Unit Test Error Report ***
+
+ PASS  .dist/1-JavaScript/Week2/unit-tests/ex1-giveCompliment.test.js
+  js-wk2-ex1-giveCompliment
+    ✅ should exist and be executable (1 ms)
+    ✅ should have all TODO comments removed
+    ✅ `giveCompliment` should not contain unneeded console.log calls
+    ✅ should take a single parameter (1 ms)
+    ✅ should include a `compliments` array inside its function body
+    ✅ the `compliments` array should be initialized with 10 strings
+    ✅ should give a random compliment: You are `compliment`, `name`!
+
+Test Suites: 1 passed, 1 total
+Tests:       7 passed, 7 total
+Snapshots:   0 total
+Time:        0.715 s, estimated 1 s
+Ran all test suites matching /C:\\Users\\Rimha\\Assignments-Cohort54\\.dist\\1-JavaScript\\Week2\\unit-tests\\ex1-giveCompliment.test.js/i.
+No linting errors detected.
+
+
+*** Spell Checker Report ***
+
+1-JavaScript/Week2/assignment/ex1-giveCompliment.js:25:21 - Unknown word (Hadid)
