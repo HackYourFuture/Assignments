@@ -1,0 +1,19 @@
+*** Unit Test Error Report ***
+
+ PASS  .dist/3-UsingAPIs/Week2/unit-tests/ex3-rollAnAce.test.js
+  api-wk2-ex3-rollAnAce
+    ✅ should have all TODO comments removed (2 ms)
+    ✅ `rollDieUntil` should not contain unneeded console.log calls
+    ✅ should not include a recursive call (1 ms)
+    ✅ should use async/wait
+    ✅ should use try/catch (1 ms)
+    ✅ should resolve as soon as a die settles on an ACE (20 ms)
+    ✅ should reject with an Error when a die rolls off the table (10 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       7 passed, 7 total
+Snapshots:   0 total
+Time:        0.441 s, estimated 1 s
+Ran all test suites matching /\/Users\/majdjadalhaq\/Desktop\/Assignments-Cohort54\/.dist\/3-UsingAPIs\/Week2\/unit-tests\/ex3-rollAnAce.test.js/i.
+No linting errors detected.
+No spelling errors detected.

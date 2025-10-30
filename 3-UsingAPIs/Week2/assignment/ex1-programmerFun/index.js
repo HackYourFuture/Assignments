@@ -16,29 +16,43 @@ Full description at: https://github.com/HackYourFuture/Assignments/blob/main/3-U
    url with `.shx`. There is no server at the modified url, therefore this 
    should result in a network (DNS) error.
 ------------------------------------------------------------------------------*/
-function requestData(url) {
-  // TODO return a promise using `fetch()`
-}
+async function requestData(url) {
+  try {
+    const response = await fetch(url);
 
+    if (!response.ok) {
+      throw new Error(`HTTP error! Status: ${response.status}`);
+    }
+
+    const data = await response.json();
+    return data;
+  } catch (error) {
+    throw error;
+  }
+}
+// Function to render image
 function renderImage(data) {
-  // TODO render the image to the DOM
+  const img = document.createElement('img');
+  img.src = data.img;
+  document.body.appendChild(img);
   console.log(data);
 }
-
+// Function to render errors
 function renderError(error) {
-  // TODO render the error to the DOM
+ const h1 = document.createElement('h1');
+ h1.textContent = error.message || error;
+ document.body.appendChild(h1);
   console.log(error);
 }
+// Refactored main function to use async/await
+async function main() {
+  try{
+    const data = await requestData('https://xkcd.now.sh/?comic=latest');
+    renderImage(data);
+  } catch (error) {
+    renderError(error);
+  }
+  }
 
-// TODO refactor with async/await and try/catch
-function main() {
-  requestData('https://xkcd.now.sh/?comic=latest')
-    .then((data) => {
-      renderImage(data);
-    })
-    .catch((error) => {
-      renderError(error);
-    });
-}
 
-window.addEventListener('load', main);
+window.addEventListener('load', main);	window.addEventListener('load', main);
